@@ -1,0 +1,82 @@
+1.6.3 - Optional hide-outdated filter with favorite exception
+- New main-table toggle and Settings > Display preference; survives restart.
+- Hide expired checks and archived entries without deleting any records.
+- Preserve starred old/archived entries, including with Current only selected.
+- Keep newly discovered, not-yet-checked proxies visible.
+- Refresh table immediately after toggling or editing a star.
+
+1.5.9 - Show new proxies immediately as each source arrives; verify in the background.
+        Show all by default (including unverified); quality filter migration,
+        exclusive good/excellent switches and first-result progress updates.
+
+1.5.8 - Check all collected proxies automatically in stages, show progress,
+        allow Stop, and distinguish batch size from total verification limit.
+
+1.5.7 - More providers, all-country focused search, editable source catalog
+- Country-focused searches apply to all selectable ISO countries, including PL
+  and UA. Add HProxy's country API and Databay's country-specific protocol feeds.
+- Add Monosans metadata, HProxy live metadata and Databay HTTP/SOCKS4/SOCKS5.
+  The initial catalog contains 13 endpoints from 6 distinct publishers.
+- Add Settings > Source catalog: add and remove public HTTPS TXT/JSON URLs;
+  choose source format and protocol, save immediately. No arbitrary HTML scraping.
+- Upgrade existing sources.txt without overwriting custom entries or
+  resurrecting user-removed sources. Keep favorites/cache/settings/history.
+- Support nested country metadata and multiple protocol fields in JSON data.
+- Locally run complete offline regression tests; live proxy availability cannot
+  be guaranteed.
+
+Proxy Atlas 1.5.5
+- Add Settings > Display > Language: English / Russian.
+- Translate main window, settings, updates, filters, countries, quality labels,
+  popup menus, tray menu, splash and common status messages.
+- Switch language immediately after Save; remember choice across launches.
+- Preserve country, protocol, quality and stability filters in both languages.
+- Store proxy statuses and export records in their original canonical format.
+- Keep existing startup scripts and console messages ASCII-only.
+
+Proxy Atlas 1.5.4
+- Fix Python launcher discovery: a working py -3.x command is accepted even if
+  its reported sys.executable is a virtual or missing filesystem path.
+- Build virtual environments via py -3.x -m venv when needed.
+- No repeat Python download when an existing compatible py launcher works.
+
+Proxy Atlas 1.5.3
+- Fix post-install Python discovery: scan per-user and system Python registry entries,
+  common installation folders and the Python launcher before and after installation.
+- Let the user provide a custom python.exe path if Python is installed elsewhere.
+- Keep diagnostic logs in LOCALAPPDATA\ProxyAtlas\setup.log and python-install.log.
+- Recreate a broken virtual environment without deleting user data.
+- Keep ASCII-only startup scripts, desktop shortcut and orange desktop interface.
+
+Previous features: native Windows desktop UI; orange splash and icon; system tray;
+source aggregation; live proxy verification; country, speed and stability filters;
+favorites; copy and export; configurable collection and checking; safe local updates.
+
+1.5.6 - Country-focused public proxy collection and clearer diagnostics
+- Selecting a country immediately schedules a focused search using the
+  providers' country-specific JSON datasets as well as the global sources.
+- If collection/checking is already running, focused collection is queued.
+- When the database cap applies, the selected country's entries are kept first
+  (without deleting favorites).
+- Country picker supports names across ISO countries, even without cached rows;
+  the table and picker display localized full names + codes (Poland (PL) / Польша (PL)).
+- The stability cell now explains unknown/short histories instead of displaying
+  an unhelpful dash for all new entries; the recorded observation rules are unchanged.
+- Public proxies do not include authentication credentials; app remains unauthenticated.
+- Data format in LOCALAPPDATA is unchanged; older cache, settings and favorites stay intact.
+
+1.6.0 - Search inside the existing country dropdown (no extra controls).
+- Type a country name in Russian or English, or its ISO code, to narrow the list.
+- Select with the mouse or press Enter; only committed choices trigger collection.
+- Escape/outside click cancels a partial query and preserves the active country.
+- Preserve filtered choices while proxy lists arrive; restore full list after selection.
+- No changes to settings, cache, favorites or verification behavior.
+
+1.6.1 — Country dropdown uses a fixed search bar above All countries. The selected country remains readonly, filtering happens only in the popup, and selecting a country initiates the focused collection.
+
+1.6.2 - Simplified table actions
+- Removed the three redundant buttons Copy selected, Copy working and Toggle favorite.
+- Single-click an address or its copy icon to copy IP:PORT; click the star to favorite.
+- Multi-select + Ctrl+C copies selected rows, and right-click provides Copy selection,
+  Copy working, favorite management and verification. Filtering controls remain.
+- No changes to collection, verification, settings, cache or favorite storage.

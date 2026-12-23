@@ -1,0 +1,12 @@
+# Виртуальные окружения
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Локальные данные обновлений (сборятся build_update.py)
+UPDATE/*.zip
+UPDATE/manifest*.json
